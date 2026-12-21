@@ -1,0 +1,10 @@
+lock.dat
+receipt.txt
+wdchk.dat
+*.exe
+*.com
+*.bin
+*.lst
+*.obj
+*.map
+*.hex
